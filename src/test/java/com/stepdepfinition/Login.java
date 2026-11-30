@@ -65,9 +65,7 @@ public class Login extends BaseClass {
 		
 		driver.get("https://web.navia.co.in/login.php");
 
-		
-
-		Thread.sleep(1000);
+		Thread.sleep(2000);
 
 		try {
 			
